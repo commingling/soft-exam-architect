@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace.json.backup*
+.obsidian/backup-*/
+*.excalidraw.md
+.copilot-index
+unamed*
+*.base

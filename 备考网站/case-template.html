@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>案例分析答题模板 · 系统架构设计师</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>📘 系统架构设计师</h2>
+      <p>软考高级 · 备考知识库</p>
+    </div>
+    <nav>
+      <a href="index.html">🏠 首页</a>
+      <div class="section-title">考试信息</div>
+      <a href="exam-overview.html">📋 考试总览</a>
+      <a href="exam-timeline.html">📅 时间节点</a>
+      <a href="exam-new-trends.html">📈 新趋势</a>
+      <div class="section-title">综合知识</div>
+      <a href="topics-quality.html">质量属性</a>
+      <a href="topics-style.html">架构风格</a>
+      <a href="topics-atam.html">ATAM 评估</a>
+      <a href="topics-microservice.html">微服务</a>
+      <a href="topics-distributed.html">分布式系统</a>
+      <a href="topics-security.html">安全架构</a>
+      <a href="topics-data.html">数据架构</a>
+      <a href="topics-cloud-native.html">云原生</a>
+      <a href="topics-ai.html">AI 系统设计</a>
+      <div class="section-title">案例分析</div>
+      <a href="case-template.html">📝 答题模板</a>
+      <div class="section-title">论文</div>
+      <a href="paper-template.html">✍️ 论文写作</a>
+      <div class="section-title">冲刺</div>
+      <a href="mustknow.html">🎯 考前必背</a>
+      <a href="schedule.html">📅 备考计划</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">📘 系统架构设计师 / <span>答题模板</span></div>
+      <div style="font-size:.8rem;color:var(--text-secondary);">2026</div>
+    </div>
+    <div class="content">
+<h1>📝 案例分析答题模板</h1>
+<h2>通用答题流程</h2>
+<div class="card-grid">
+  <div class="card"><h3>① 判断题型</h3><ul><li>架构风格识别</li><li>质量属性措施</li><li>分布式/安全/数据</li><li>架构评估（ATAM）</li></ul></div>
+  <div class="card"><h3>② 套模板</h3><ul><li>题干识别词 → 对应考点</li><li>标准答案关键词</li><li>补充术语和场景</li></ul></div>
+  <div class="card"><h3>③ 补全</h3><ul><li>缺术语：补充专业名词</li><li>缺场景：结合项目背景</li><li>缺权衡：说明优缺点</li></ul></div>
+  <div class="card"><h3>④ 画图（机考）</h3><ul><li>使用 VSCode 插件画 SVG</li><li>方框=构件、箭头=连接件</li><li>标注协议和接口</li></ul></div>
+</div>
+
+<h2>答题框架</h2>
+<div class="card">
+  <p><strong>问题定位 → 理论应用 → 方案选型 → 数据支撑</strong></p>
+  <div class="highlight">例如高并发场景："QPS 激增导致响应变慢 → 缓存+消息队列削峰填谷 → Redis 缓存热点数据，Kafka 异步写入 → 压测验证 TPS 从 500 提升到 2000"</div>
+</div>
+
+<h2>专题模板</h2>
+<table>
+  <tr><th>专题</th><th>关键考点</th></tr>
+  <tr><td>质量属性</td><td>性能/可用性/安全设计策略、属性间权衡</td></tr>
+  <tr><td>安全架构</td><td>认证（JWT）、授权（RBAC）、加密、审计、等保</td></tr>
+  <tr><td>微服务治理</td><td>注册发现、配置中心、网关、限流熔断、链路追踪</td></tr>
+  <tr><td>数据架构</td><td>建模、索引、缓存、读写分离、ES 搜索</td></tr>
+  <tr><td>架构评估</td><td>ATAM 步骤、效用树、风险/权衡点识别</td></tr>
+</table>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>分布式系统 · 系统架构设计师</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>📘 系统架构设计师</h2>
+      <p>软考高级 · 备考知识库</p>
+    </div>
+    <nav>
+      <a href="index.html">🏠 首页</a>
+      <div class="section-title">考试信息</div>
+      <a href="exam-overview.html">📋 考试总览</a>
+      <a href="exam-timeline.html">📅 时间节点</a>
+      <a href="exam-new-trends.html">📈 新趋势</a>
+      <div class="section-title">综合知识</div>
+      <a href="topics-quality.html">质量属性</a>
+      <a href="topics-style.html">架构风格</a>
+      <a href="topics-atam.html">ATAM 评估</a>
+      <a href="topics-microservice.html">微服务</a>
+      <a href="topics-distributed.html">分布式系统</a>
+      <a href="topics-security.html">安全架构</a>
+      <a href="topics-data.html">数据架构</a>
+      <a href="topics-cloud-native.html">云原生</a>
+      <a href="topics-ai.html">AI 系统设计</a>
+      <div class="section-title">案例分析</div>
+      <a href="case-template.html">📝 答题模板</a>
+      <div class="section-title">论文</div>
+      <a href="paper-template.html">✍️ 论文写作</a>
+      <div class="section-title">冲刺</div>
+      <a href="mustknow.html">🎯 考前必背</a>
+      <a href="schedule.html">📅 备考计划</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">📘 系统架构设计师 / <span>分布式系统</span></div>
+      <div style="font-size:.8rem;color:var(--text-secondary);">2026</div>
+    </div>
+    <div class="content">
+<h1>📖 分布式系统</h1>
+<h2>基础理论</h2><div class="card-grid">
+<div class="card"><h3>CAP 定理</h3><ul><li>C 一致性、A 可用性、P 分区容错</li><li>最多满足两项，必选 P</li></ul></div>
+<div class="card"><h3>BASE 理论</h3><ul><li>基本可用、软状态、最终一致性</li><li>AP 方案的实践指导</li></ul></div>
+</div>
+<h2>分布式事务</h2><table><tr><th>方案</th><th>说明</th></tr><tr><td>2PC</td><td>准备+提交，强一致但慢</td></tr><tr><td>TCC</td><td>Try-Confirm-Cancel</td></tr><tr><td>Saga</td><td>长事务+补偿</td></tr><tr><td>可靠事件</td><td>MQ+本地事务表</td></tr></table>
+<h2>缓存策略</h2><div class="card-grid">
+<div class="card"><h3>旁路缓存</h3><ul><li>读 miss→查 DB→回写缓存</li><li>写 DB→删缓存</li></ul></div>
+<div class="card"><h3>读写穿透</h3><ul><li>缓存层封装 DB</li></ul></div>
+<div class="card"><h3>异步回写</h3><ul><li>先写缓存后刷 DB</li></ul></div>
+</div>
+<h2>幂等设计</h2><p>唯一主键、状态机、去重表、Token 机制。</p>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

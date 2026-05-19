@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数据架构 · 系统架构设计师</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>📘 系统架构设计师</h2>
+      <p>软考高级 · 备考知识库</p>
+    </div>
+    <nav>
+      <a href="index.html">🏠 首页</a>
+      <div class="section-title">考试信息</div>
+      <a href="exam-overview.html">📋 考试总览</a>
+      <a href="exam-timeline.html">📅 时间节点</a>
+      <a href="exam-new-trends.html">📈 新趋势</a>
+      <div class="section-title">综合知识</div>
+      <a href="topics-quality.html">质量属性</a>
+      <a href="topics-style.html">架构风格</a>
+      <a href="topics-atam.html">ATAM 评估</a>
+      <a href="topics-microservice.html">微服务</a>
+      <a href="topics-distributed.html">分布式系统</a>
+      <a href="topics-security.html">安全架构</a>
+      <a href="topics-data.html">数据架构</a>
+      <a href="topics-cloud-native.html">云原生</a>
+      <a href="topics-ai.html">AI 系统设计</a>
+      <div class="section-title">案例分析</div>
+      <a href="case-template.html">📝 答题模板</a>
+      <div class="section-title">论文</div>
+      <a href="paper-template.html">✍️ 论文写作</a>
+      <div class="section-title">冲刺</div>
+      <a href="mustknow.html">🎯 考前必背</a>
+      <a href="schedule.html">📅 备考计划</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">📘 系统架构设计师 / <span>数据架构</span></div>
+      <div style="font-size:.8rem;color:var(--text-secondary);">2026</div>
+    </div>
+    <div class="content">
+<h1>📖 数据架构</h1>
+<div class="card-grid">
+  <div class="card"><h3>数据建模</h3><ul><li>概念模型（ER）→ 逻辑模型 → 物理模型</li><li>范式：1NF/2NF/3NF/BCNF</li><li>反范式：冗余换性能</li></ul></div>
+  <div class="card"><h3>索引优化</h3><ul><li>B+ 树索引（MySQL）</li><li>倒排索引（Elasticsearch）</li><li>覆盖索引、最左前缀</li></ul></div>
+  <div class="card"><h3>缓存</h3><ul><li>Redis：String/Hash/ZSet/List 数据结构</li><li>持久化：RDB（快照）/ AOF（日志）</li><li>集群：Redis Cluster / Sentinel</li></ul></div>
+  <div class="card"><h3>读写分离</h3><ul><li>主库写、从库读</li><li>读写分离中间件（ShardingSphere）</li><li>数据同步延迟关注</li></ul></div>
+  <div class="card"><h3>分库分表</h3><ul><li>水平分片（Sharding）</li><li>垂直分片</li><li>MyCat / ShardingSphere</li></ul></div>
+  <div class="card"><h3>搜索引擎</h3><ul><li>Elasticsearch 倒排索引</li><li>分词器（IK）</li><li>DSL 查询、聚合分析</li></ul></div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

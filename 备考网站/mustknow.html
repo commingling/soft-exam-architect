@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考前必背 · 系统架构设计师</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>📘 系统架构设计师</h2>
+      <p>软考高级 · 备考知识库</p>
+    </div>
+    <nav>
+      <a href="index.html">🏠 首页</a>
+      <div class="section-title">考试信息</div>
+      <a href="exam-overview.html">📋 考试总览</a>
+      <a href="exam-timeline.html">📅 时间节点</a>
+      <a href="exam-new-trends.html">📈 新趋势</a>
+      <div class="section-title">综合知识</div>
+      <a href="topics-quality.html">质量属性</a>
+      <a href="topics-style.html">架构风格</a>
+      <a href="topics-atam.html">ATAM 评估</a>
+      <a href="topics-microservice.html">微服务</a>
+      <a href="topics-distributed.html">分布式系统</a>
+      <a href="topics-security.html">安全架构</a>
+      <a href="topics-data.html">数据架构</a>
+      <a href="topics-cloud-native.html">云原生</a>
+      <a href="topics-ai.html">AI 系统设计</a>
+      <div class="section-title">案例分析</div>
+      <a href="case-template.html">📝 答题模板</a>
+      <div class="section-title">论文</div>
+      <a href="paper-template.html">✍️ 论文写作</a>
+      <div class="section-title">冲刺</div>
+      <a href="mustknow.html">🎯 考前必背</a>
+      <a href="schedule.html">📅 备考计划</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">📘 系统架构设计师 / <span>考前必背</span></div>
+      <div style="font-size:.8rem;color:var(--text-secondary);">2026</div>
+    </div>
+    <div class="content">
+<h1>🎯 考前必背 20 条</h1>
+<details class="card" open><summary>001. 架构风格的核心含义</summary><div class="body">架构风格规定系统构件、连接件、约束和交互方式，是一类系统组织方案的抽象。</div></details>
+<details class="card" open><summary>002. 分层架构的核心思想</summary><div class="body">将系统划分为表现层、业务层、数据访问层等，各层职责清晰，通过接口调用降低耦合。</div></details>
+<details class="card"><summary>003. 管道-过滤器风格</summary><div class="body">适合数据转换、编译器、日志处理。过滤器独立、易组合、可复用。</div></details>
+<details class="card"><summary>004. 事件驱动架构</summary><div class="body">通过事件发布/订阅解耦。适合异步、高并发、实时响应。挑战是事件一致性和调试。</div></details>
+<details class="card"><summary>005. 微服务 vs SOA</summary><div class="body">微服务强调服务自治、独立部署、去中心化治理；SOA 侧重 ESB 集中式治理。</div></details>
+<details class="card"><summary>006. CAP 定理</summary><div class="body">分布式系统无法同时满足一致性、可用性、分区容错性，最多满足两项。必选 P。</div></details>
+<details class="card"><summary>007. BASE 理论</summary><div class="body">基本可用 + 软状态 + 最终一致性。CAP 中 AP 方案的实践指导。</div></details>
+<details class="card"><summary>008. ATAM 评估核心步骤</summary><div class="body">描述评估 → 业务动机 → 架构视图 → 场景集合 → 场景分析 → 权衡点发现 → 输出。</div></details>
+<details class="card"><summary>009. 质量属性设计策略</summary><div class="body">性能→缓存/资源调度；可用性→冗余/故障转移；安全→加密/认证/审计；可维护性→模块化。</div></details>
+<details class="card"><summary>010. 质量属性效用树</summary><div class="body">效用 → 属性 → 细化 → 场景。ATAM 通过效用树把业务目标转为可衡量场景。</div></details>
+<details class="card"><summary>011. 分布式事务选型</summary><div class="body">2PC(强一致/慢)、TCC(补偿/侵入强)、Saga(长事务)、可靠事件(最终一致/推荐)。</div></details>
+<details class="card"><summary>012. RBAC 核心模型</summary><div class="body">用户-角色-权限三层映射。支持角色继承、职责分离、最小权限原则。</div></details>
+<details class="card"><summary>013. 缓存三大策略</summary><div class="body">旁路缓存(Cache Aside)、读写穿透(Read/Write Through)、异步回写(Write Behind)。</div></details>
+<details class="card"><summary>014. 幂等实现方案</summary><div class="body">唯一主键、状态机、去重表、Token 预生成。确保同一操作多次执行结果一致。</div></details>
+<details class="card"><summary>015. 4+1 视图模型</summary><div class="body">逻辑(功能)、进程(并发)、开发(模块)、物理(部署) + 场景(用例)贯穿四者。</div></details>
+<details class="card"><summary>016. Docker vs VM</summary><div class="body">Docker 共享宿主 OS 内核，启动秒级；VM 有独立 OS，启动分钟级。</div></details>
+<details class="card"><summary>017. Kubernetes 核心组件</summary><div class="body">API Server、etcd、Scheduler、Controller Manager、Kubelet、Kube-proxy。</div></details>
+<details class="card"><summary>018. 零信任三原则</summary><div class="body">永不信任始终验证、最小权限、微隔离。不依赖网络位置做信任决策。</div></details>
+<details class="card"><summary>019. 论文结构黄金比例</summary><div class="body">背景(15%)→问题(10%)→措施(50%)→效果(15%)→反思(5%)。核心在措施部分。</div></details>
+<details class="card"><summary>020. 架构图画图要点</summary><div class="body">机考用 VSCode 插件画 SVG 图。方框=构件、箭头=连接件、标注=协议。</div></details>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

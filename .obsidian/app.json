@@ -1,0 +1,9 @@
+{
+  "promptDelete": false,
+  "safeMode": false,
+  "legacyEditor": false,
+  "livePreview": true,
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00-首页与导航"
+}

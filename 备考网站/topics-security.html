@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>安全架构 · 系统架构设计师</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>📘 系统架构设计师</h2>
+      <p>软考高级 · 备考知识库</p>
+    </div>
+    <nav>
+      <a href="index.html">🏠 首页</a>
+      <div class="section-title">考试信息</div>
+      <a href="exam-overview.html">📋 考试总览</a>
+      <a href="exam-timeline.html">📅 时间节点</a>
+      <a href="exam-new-trends.html">📈 新趋势</a>
+      <div class="section-title">综合知识</div>
+      <a href="topics-quality.html">质量属性</a>
+      <a href="topics-style.html">架构风格</a>
+      <a href="topics-atam.html">ATAM 评估</a>
+      <a href="topics-microservice.html">微服务</a>
+      <a href="topics-distributed.html">分布式系统</a>
+      <a href="topics-security.html">安全架构</a>
+      <a href="topics-data.html">数据架构</a>
+      <a href="topics-cloud-native.html">云原生</a>
+      <a href="topics-ai.html">AI 系统设计</a>
+      <div class="section-title">案例分析</div>
+      <a href="case-template.html">📝 答题模板</a>
+      <div class="section-title">论文</div>
+      <a href="paper-template.html">✍️ 论文写作</a>
+      <div class="section-title">冲刺</div>
+      <a href="mustknow.html">🎯 考前必背</a>
+      <a href="schedule.html">📅 备考计划</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">📘 系统架构设计师 / <span>安全架构</span></div>
+      <div style="font-size:.8rem;color:var(--text-secondary);">2026</div>
+    </div>
+    <div class="content">
+<h1>📖 安全架构</h1>
+<h2>核心维度</h2>
+<div class="card-grid">
+  <div class="card"><h3>认证</h3><ul><li>JWT / OAuth2 / IAM 单点登录</li><li>多因素认证</li></ul></div>
+  <div class="card"><h3>授权</h3><ul><li>RBAC：用户→角色→权限三层映射</li><li>数据密级、权限拦截链</li></ul></div>
+  <div class="card"><h3>传输加密</h3><ul><li>TLS / HTTPS</li><li>国密算法（SM2/SM3/SM4）</li></ul></div>
+  <div class="card"><h3>审计</h3><ul><li>操作日志、登录日志</li><li>审计链路不可篡改</li></ul></div>
+  <div class="card"><h3>数据保护</h3><ul><li>数据脱敏、加密存储</li><li>备份恢复策略</li></ul></div>
+  <div class="card"><h3>等保合规</h3><ul><li>等保 2.0 三级要求</li><li>物理/网络/主机/应用/数据安全</li></ul></div>
+</div>
+<h2>零信任架构（2026 新增重点）</h2>
+<div class="card">
+  <ul><li>核心理念：永不信任，始终验证</li><li>微隔离：东西向流量控制</li><li>持续认证：每次请求都需要验证</li><li>最小权限：只给所需的最小权限</li></ul>
+  <div class="highlight">CASB（云访问安全代理）+ SDP（软件定义边界）+ 微隔离是零信任三大技术支柱。</div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

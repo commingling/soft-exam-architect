@@ -1,0 +1,10 @@
+{
+  "types": {
+    "0": "audio",
+    "1": "directory",
+    "2": "file",
+    "3": "markdown",
+    "4": "pdf",
+    "5": "unknown"
+  }
+}

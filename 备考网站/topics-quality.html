@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>质量属性 · 系统架构设计师</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>📘 系统架构设计师</h2>
+      <p>软考高级 · 备考知识库</p>
+    </div>
+    <nav>
+      <a href="index.html">🏠 首页</a>
+      <div class="section-title">考试信息</div>
+      <a href="exam-overview.html">📋 考试总览</a>
+      <a href="exam-timeline.html">📅 时间节点</a>
+      <a href="exam-new-trends.html">📈 新趋势</a>
+      <div class="section-title">综合知识</div>
+      <a href="topics-quality.html">质量属性</a>
+      <a href="topics-style.html">架构风格</a>
+      <a href="topics-atam.html">ATAM 评估</a>
+      <a href="topics-microservice.html">微服务</a>
+      <a href="topics-distributed.html">分布式系统</a>
+      <a href="topics-security.html">安全架构</a>
+      <a href="topics-data.html">数据架构</a>
+      <a href="topics-cloud-native.html">云原生</a>
+      <a href="topics-ai.html">AI 系统设计</a>
+      <div class="section-title">案例分析</div>
+      <a href="case-template.html">📝 答题模板</a>
+      <div class="section-title">论文</div>
+      <a href="paper-template.html">✍️ 论文写作</a>
+      <div class="section-title">冲刺</div>
+      <a href="mustknow.html">🎯 考前必背</a>
+      <a href="schedule.html">📅 备考计划</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">📘 系统架构设计师 / <span>质量属性</span></div>
+      <div style="font-size:.8rem;color:var(--text-secondary);">2026</div>
+    </div>
+    <div class="content">
+<h1>📖 质量属性</h1><p>质量属性描述系统"做得好不好"，是非功能需求的核心表达。</p>
+<h2>常见质量属性</h2><div class="card-grid">
+<div class="card"><h3>性能</h3><ul><li>响应时间、吞吐量、并发</li><li>策略：缓存、资源调度、异步、负载均衡</li></ul></div>
+<div class="card"><h3>可用性</h3><ul><li>系统正常运行时间比例</li><li>策略：冗余、故障转移、心跳检测、限流降级</li></ul></div>
+<div class="card"><h3>可靠性</h3><ul><li>无故障运行能力</li><li>策略：容错、重试、幂等、事务补偿</li></ul></div>
+<div class="card"><h3>安全性</h3><ul><li>机密性、完整性、可用性</li><li>策略：加密、认证/授权、审计、零信任</li></ul></div>
+<div class="card"><h3>可维护性</h3><ul><li>修改的难易程度</li><li>策略：模块化、接口隔离、统一日志</li></ul></div>
+<div class="card"><h3>可扩展性</h3><ul><li>系统应对增长的能力</li><li>策略：水平扩展、无状态设计、分区</li></ul></div>
+<div class="card"><h3>可测试性</h3><ul><li>测试的便利程度</li><li>策略：接口契约、Mock、依赖注入</li></ul></div>
+<div class="card"><h3>可移植性</h3><ul><li>跨平台运行能力</li><li>策略：容器化、抽象层</li></ul></div>
+</div>
+<h2>质量属性效用树</h2><div class="card"><p>效用（整体质量）→ 属性分类 → 属性细化 → 场景（具体可衡量）</p></div>
+<h2>案例常考</h2><table><tr><th>场景</th><th>措施</th></tr><tr><td>高并发</td><td>Redis 缓存 + Kafka 削峰 + Sentinel 限流</td></tr><tr><td>高可用</td><td>冗余部署 + 故障转移 + 健康检查</td></tr><tr><td>数据安全</td><td>TLS 加密 + 数据脱敏 + RBAC + 审计</td></tr></table>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

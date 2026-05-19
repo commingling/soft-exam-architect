@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>架构风格 · 系统架构设计师</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>📘 系统架构设计师</h2>
+      <p>软考高级 · 备考知识库</p>
+    </div>
+    <nav>
+      <a href="index.html">🏠 首页</a>
+      <div class="section-title">考试信息</div>
+      <a href="exam-overview.html">📋 考试总览</a>
+      <a href="exam-timeline.html">📅 时间节点</a>
+      <a href="exam-new-trends.html">📈 新趋势</a>
+      <div class="section-title">综合知识</div>
+      <a href="topics-quality.html">质量属性</a>
+      <a href="topics-style.html">架构风格</a>
+      <a href="topics-atam.html">ATAM 评估</a>
+      <a href="topics-microservice.html">微服务</a>
+      <a href="topics-distributed.html">分布式系统</a>
+      <a href="topics-security.html">安全架构</a>
+      <a href="topics-data.html">数据架构</a>
+      <a href="topics-cloud-native.html">云原生</a>
+      <a href="topics-ai.html">AI 系统设计</a>
+      <div class="section-title">案例分析</div>
+      <a href="case-template.html">📝 答题模板</a>
+      <div class="section-title">论文</div>
+      <a href="paper-template.html">✍️ 论文写作</a>
+      <div class="section-title">冲刺</div>
+      <a href="mustknow.html">🎯 考前必背</a>
+      <a href="schedule.html">📅 备考计划</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">📘 系统架构设计师 / <span>架构风格</span></div>
+      <div style="font-size:.8rem;color:var(--text-secondary);">2026</div>
+    </div>
+    <div class="content">
+<h1>📖 架构风格</h1><p>架构风格规定系统构件、连接件、约束和交互方式。</p>
+<div class="card-grid">
+<div class="card"><h3>分层架构</h3><ul><li>表现层→业务层→数据访问层</li><li>结构清晰，适合企业系统</li></ul></div>
+<div class="card"><h3>MVC</h3><ul><li>Model-View-Controller</li><li>适合 Web 应用</li></ul></div>
+<div class="card"><h3>管道-过滤器</h3><ul><li>适合数据转换、编译器</li><li>过滤器独立易组合</li></ul></div>
+<div class="card"><h3>事件驱动</h3><ul><li>发布/订阅，异步解耦</li><li>适合高并发实时场景</li></ul></div>
+<div class="card"><h3>微服务</h3><ul><li>小型自治服务</li><li>独立进程、轻量通信</li></ul></div>
+<div class="card"><h3>SOA</h3><ul><li>ESB 集中式治理</li><li>适合异构系统集成</li></ul></div>
+<div class="card"><h3>黑板架构</h3><ul><li>共享数据仓库</li><li>适合 AI 推理场景</li></ul></div>
+<div class="card"><h3>仓储架构</h3><ul><li>数据驱动</li><li>适合内容管理</li></ul></div>
+</div>
+<h2>4+1 视图模型</h2><table><tr><th>视图</th><th>关注</th></tr><tr><td>逻辑视图</td><td>功能</td></tr><tr><td>进程视图</td><td>并发</td></tr><tr><td>开发视图</td><td>模块</td></tr><tr><td>物理视图</td><td>部署</td></tr><tr><td>场景视图</td><td>用例（贯穿）</td></tr></table>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>微服务架构 · 系统架构设计师</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>📘 系统架构设计师</h2>
+      <p>软考高级 · 备考知识库</p>
+    </div>
+    <nav>
+      <a href="index.html">🏠 首页</a>
+      <div class="section-title">考试信息</div>
+      <a href="exam-overview.html">📋 考试总览</a>
+      <a href="exam-timeline.html">📅 时间节点</a>
+      <a href="exam-new-trends.html">📈 新趋势</a>
+      <div class="section-title">综合知识</div>
+      <a href="topics-quality.html">质量属性</a>
+      <a href="topics-style.html">架构风格</a>
+      <a href="topics-atam.html">ATAM 评估</a>
+      <a href="topics-microservice.html">微服务</a>
+      <a href="topics-distributed.html">分布式系统</a>
+      <a href="topics-security.html">安全架构</a>
+      <a href="topics-data.html">数据架构</a>
+      <a href="topics-cloud-native.html">云原生</a>
+      <a href="topics-ai.html">AI 系统设计</a>
+      <div class="section-title">案例分析</div>
+      <a href="case-template.html">📝 答题模板</a>
+      <div class="section-title">论文</div>
+      <a href="paper-template.html">✍️ 论文写作</a>
+      <div class="section-title">冲刺</div>
+      <a href="mustknow.html">🎯 考前必背</a>
+      <a href="schedule.html">📅 备考计划</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">📘 系统架构设计师 / <span>微服务</span></div>
+      <div style="font-size:.8rem;color:var(--text-secondary);">2026</div>
+    </div>
+    <div class="content">
+<h1>📖 微服务架构</h1>
+<div class="card-grid">
+<div class="card"><h3>服务拆分</h3><ul><li>业务边界、数据边界、变更频率</li><li>每个服务独立数据库</li></ul></div>
+<div class="card"><h3>注册发现</h3><ul><li>Nacos / Eureka / Consul</li><li>健康检查 + 负载均衡</li></ul></div>
+<div class="card"><h3>网关</h3><ul><li>Spring Cloud Gateway</li><li>路由、认证、限流</li></ul></div>
+<div class="card"><h3>治理</h3><ul><li>Sentinel 限流熔断</li><li>降级、重试、超时</li></ul></div>
+<div class="card"><h3>配置中心</h3><ul><li>Nacos Config / Apollo</li><li>动态配置刷新</li></ul></div>
+<div class="card"><h3>可观测性</h3><ul><li>SkyWalking 链路追踪</li><li>Prometheus + ELK</li></ul></div>
+</div>
+<h2>分布式事务</h2><table><tr><th>方案</th><th>一致性</th></tr><tr><td>2PC</td><td>强一致</td></tr><tr><td>TCC</td><td>最终一致</td></tr><tr><td>Saga</td><td>最终一致</td></tr><tr><td>可靠事件</td><td>最终一致（推荐）</td></tr></table>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
